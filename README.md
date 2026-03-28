@@ -9,6 +9,7 @@ This project assumes trajectories with poses of type double. There is not yet im
 Tests are custom/manual, and don't use a frame work such as GoogleTest.
 
 Features:
+
 -print trajectory
 
 -sort by x pose
@@ -22,6 +23,7 @@ Features:
 -empty-trajectory handling with std::optional
 
 -unit tests
+
 
 ##File structure
 'Pose2D.hpp':
