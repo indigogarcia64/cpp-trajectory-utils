@@ -37,11 +37,15 @@ Test executable
 Build configuration
 
 ##Build instructions
+```bash
 mkdir build
 cd build
 cmake ..
 cmake --build .
+```
 
 ##Run instructions
+```bash
 ./trajectory_demo
 ./trajectory_tests
+```
