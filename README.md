@@ -10,11 +10,17 @@ Tests are custom/manual, and don't use a frame work such as GoogleTest.
 
 Features:
 -print trajectory
+
 -sort by x pose
+
 -shifting the trajectory's x coordinates
+
 -computing the average x and y coordinate
+
 -finding the min/max x coordinate
+
 -empty-trajectory handling with std::optional
+
 -unit tests
 
 ##File structure
